@@ -26,6 +26,7 @@
 | [1859-sorting-the-sentence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1859-sorting-the-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3794-reverse-string-prefix](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/3794-reverse-string-prefix) |
 ## Simulation
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0392-is-subsequence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [3794-reverse-string-prefix](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/3794-reverse-string-prefix) |
 ## Dynamic Programming
 |  |
 | ------- |
