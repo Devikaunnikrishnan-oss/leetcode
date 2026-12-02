@@ -42,6 +42,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -102,6 +103,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [3794-reverse-string-prefix](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/3794-reverse-string-prefix) |
