@@ -63,6 +63,7 @@
 | [1816-truncate-sentence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2032-two-out-of-three](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2032-two-out-of-three) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 ## Hash Table
@@ -74,6 +75,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2032-two-out-of-three](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2032-two-out-of-three) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -108,6 +110,7 @@
 | [0231-power-of-two](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0231-power-of-two) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2032-two-out-of-three](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2032-two-out-of-three) |
 ## Prefix Sum
 |  |
 | ------- |
