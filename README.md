@@ -43,6 +43,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0169-majority-element) |
@@ -155,6 +156,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Heap (Priority Queue)
 |  |
