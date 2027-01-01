@@ -61,6 +61,7 @@
 | [1672-richest-customer-wealth](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1710-maximum-units-on-a-truck](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1710-maximum-units-on-a-truck) |
+| [1725-number-of-rectangles-that-can-form-the-largest-square](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1725-number-of-rectangles-that-can-form-the-largest-square) |
 | [1748-sum-of-unique-elements](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1773-count-items-matching-a-rule](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1773-count-items-matching-a-rule) |
 | [1816-truncate-sentence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1816-truncate-sentence) |
