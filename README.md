@@ -30,6 +30,7 @@
 | [1816-truncate-sentence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1816-truncate-sentence) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1859-sorting-the-sentence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1859-sorting-the-sentence) |
+| [2000-reverse-prefix-of-word](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3794-reverse-string-prefix](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/3794-reverse-string-prefix) |
@@ -127,6 +128,7 @@
 | [0283-move-zeroes](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [2000-reverse-prefix-of-word](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [3794-reverse-string-prefix](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/3794-reverse-string-prefix) |
 ## Dynamic Programming
 |  |
@@ -173,4 +175,8 @@
 |  |
 | ------- |
 | [1710-maximum-units-on-a-truck](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/1710-maximum-units-on-a-truck) |
+## Stack
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/Devikaunnikrishnan-oss/leetcode/tree/master/2000-reverse-prefix-of-word) |
 <!---LeetCode Topics End-->
